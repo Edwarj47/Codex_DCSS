@@ -1,0 +1,14 @@
+# InfiniteAI MCP registry
+[servers]
+
+[servers.search]
+enabled = true
+path = "mcp_servers/search/server.py"
+
+[servers.self]
+enabled = true
+path = "mcp_servers/self/server.py"
+
+[servers.shell]
+enabled = true
+path = "mcp_servers/shell/server.py"

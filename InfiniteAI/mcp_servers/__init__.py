@@ -1,0 +1,1 @@
+"""InfiniteAI MCP server package."""

@@ -1,0 +1,13 @@
+services:
+  infiniteai:
+    build:
+      dockerfile: Dockerfile.cuda
+    environment:
+      N_GPU_LAYERS: ${N_GPU_LAYERS:-999}
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

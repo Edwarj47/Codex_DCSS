@@ -1,0 +1,1 @@
+"""Self-edit MCP server."""

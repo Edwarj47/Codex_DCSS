@@ -1,0 +1,30 @@
+{
+  "company_name": "Data Centric Software Solutions LLC",
+  "product_name": "InfiniteAI",
+  "product_slug": "infiniteai",
+  "license_model": "personal_portable",
+  "price_usd": 10,
+  "version": "0.1.0",
+  "windows": {
+    "bundle_name": "InfiniteAI-Windows-x64.zip",
+    "launcher_name": "InfiniteAI.exe",
+    "launcher_source": "release/windows/launcher_main.py",
+    "launcher_spec": "release/windows/InfiniteAI.spec",
+    "signing_method": "Authenticode"
+  },
+  "macos_arm": {
+    "bundle_name": "InfiniteAI-mac-arm.dmg",
+    "launcher_name": "InfiniteAI.app",
+    "signing_method": "Apple Developer ID"
+  },
+  "macos_x86": {
+    "bundle_name": "InfiniteAI-mac-x86.dmg",
+    "launcher_name": "InfiniteAI.app",
+    "signing_method": "Apple Developer ID"
+  },
+  "linux": {
+    "bundle_name": "InfiniteAI-linux-x64.tar.gz",
+    "launcher_name": "InfiniteAI",
+    "signing_method": "SHA256+optional GPG"
+  }
+}
